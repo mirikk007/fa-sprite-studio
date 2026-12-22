@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'none'; frame-src 'self' about:; base-uri 'none'; form-action 'none'"
+    />
+    <title>Sprite Studio · Набор иконок для сайта</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <div>
+          <span class="logo"
+            ><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 6H21 M3 12H21 M3 18H21 M7 4V8 M16 10V14 M10 16V20" /></svg></span
+          >Sprite Studio
+        </div>
+        <small>Локальный режим</small>
+      </header>
+      <h1>Набор иконок для сайта</h1>
+      <p>Найдите иконки по имени, соберите SVG-спрайт и получите готовую разметку.</p>
+      <div id="alert" role="alert"></div>
+      <div class="pair">
+        <section>
+          <div class="line">
+            <input
+              id="search"
+              type="search"
+              placeholder="Найти, например cloud"
+              aria-label="Поиск"
+            /><small id="count"></small>
+          </div>
+          <div id="icons"></div>
+          <div class="line">
+            <button class="soft" id="prev">← Назад</button><small id="num"></small
+            ><button class="soft" id="next">Далее →</button>
+          </div>
+        </section>
+        <section>
+          <div class="line">
+            <h2 id="amount"></h2>
+            <button id="reset" class="soft">Очистить</button>
+          </div>
+          <div id="chosen"></div>
+          <h3>HTML для вставки</h3>
+          <textarea aria-label="Код" id="html" readonly rows="7"></textarea>
+          <div class="line"><button id="save">Скачать SVG</button><small id="size"></small></div>
+          <p>Разместите icons.svg рядом со страницей на одном сервере.</p>
+          <small
+            >Font Awesome Free · Fonticons, Inc. ·
+            <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small
+          >
+        </section>
+      </div>
+
+      <footer>
+        <span
+          >На базе
+          <a href="https://github.com/FortAwesome/Font-Awesome">FortAwesome/Font-Awesome</a></span
+        ><a href="https://github.com/mirikk007/fa-sprite-studio">Код и инструкция ↗</a>
+      </footer>
+    </main>
+    <script src="vendor/icons.js"></script>
+    <script src="extension.js"></script>
+    <script src="helpers.js"></script>
+  </body>
+</html>
